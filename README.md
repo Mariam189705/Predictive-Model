@@ -1,0 +1,1 @@
+The project combined data preparation, descriptive analysis, predictive modeling, and Power BI visualization to examine the relationship between academic performance, advising engagement, and declaration outcomes
